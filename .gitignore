@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files (contains secrets)
+.env
+.env.local
+.env.production
+.env.development.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+
+# Docker volumes
+pgdata/
+minio_data/
+
+# Backups
+backups/
+
+# WorkBuddy (project memory, not part of source)
+.workbuddy/memory/
